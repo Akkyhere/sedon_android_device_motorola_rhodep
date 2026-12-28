@@ -48,5 +48,6 @@ TARGET_SCREEN_WIDTH := 1080
 TARGET_SCREEN_HEIGHT := 2400
 TARGET_BOOTANIMATION_HALF_RES := false
 
-# Motorola Stock Camera
-$(call inherit-product, vendor/motorola/camera/camera.mk)
+# Motorola Stock Camera - Android 17
+TARGET_MOTCAMERA4 := rhodep
+$(call inherit-product, vendor/motorola/MotCamera4-sm6375/motcamera4.mk)
