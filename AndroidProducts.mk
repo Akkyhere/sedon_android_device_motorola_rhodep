@@ -4,7 +4,7 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/rr_rhodep.mk
+    $(LOCAL_DIR)/custom_rhodep.mk
 
 COMMON_LUNCH_CHOICES := \
-    rr_rhodep-cp2a-userdebug
+    custom_rhodep-cp4a-userdebug
